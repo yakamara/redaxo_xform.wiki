@@ -1,6 +1,4 @@
-Hallo,
-
-XForm ist ein AddOn für das REDAXO CMS welches helfen soll, wenn man unterschiedlichste Formulare aufbauen will. Diese Formulare können aus diversen Feldern bestehen, unterschiedlich überprüft werden und letztendlich EMails verschicken oder Einträge in Datenbank vollziehen. Dieses Tutorial bezieht sich immer auf die aktuellste Version.
+XForm ist ein AddOn für das REDAXO CMS, welches helfen soll unterschiedlichste Formulare aufzubauen. Diese Formulare können aus diversen Feldern bestehen, unterschiedlich überprüft werden und letztendlich E-Mails verschicken oder Einträge in Datenbank vollziehen. Dieses Tutorial bezieht sich immer auf die aktuellste Version.
 
 Über den Menüpunkt "Setup" kann man mit Modul erstellen oder aktualisieren das Modul-XFormbuilder nutzen. In jedem Artikel ist nun, sofern es das Template erlaubt und man die entsprechenden Userrechte dazu hat, dieses Modul verfügbar.
 
@@ -21,8 +19,3 @@ validate|empty|name|Bitte gib den Namen ein
 action|showtext|<p>Super - du hast einen Namen eingetragen</p>
 
 Das Formular besteht aus einem Text-Input-Feld, dieses wird überprüft ob es eingetragen worden ist und anschliessend wird eine Meldung ausgegeben. Das HTML-Markup wird in diesem Fall automatisch. Sowohl die Fehlermeldungen, wie auch das ganze Formular ansich.
-
-
-
-
-
