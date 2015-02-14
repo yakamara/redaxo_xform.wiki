@@ -22,7 +22,8 @@ newvalue = der Neue Wert, der gesetzt werden soll
 **form_name** | default=formular / Standardformularkennung. Sollte man mehrere Formulare auf einer Seite verwenden, muss dieser Wert verschieden sein
 **form_id** | default=form_formular / HTML Formularkennung. <form id=""
 **form_class** | default=rex-xform / Formklasse. <form class=""
-**form_wrap_id** | default=rex-xform / <div Wrapper Klasse
+**form_wrap_id** | default=rex-xform / <div Wrapper ID
+**form_wrap_class** | default=xform / <div Wrapper Klasse
 **form_label_type** | default="html" // wenn man den Wert hier auf "plain" setzt, werde die Feldlabels nicht als HTML interpretiert sind mit htmlspecialchars und nl2br maskiert
 
 **form_skin** | default="default" / Man kann eigene Skins reinhängen. Im Moment ist ein Skin "bootstrap" möglich. Damit sind die Formulardefintionen an das Bootstrapframework angelehnt.
