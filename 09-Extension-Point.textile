@@ -1,0 +1,37 @@
+h2. Extension Points
+
+dienen dazu, um sich an bestimmte Stellen in REDAXO und in diesem FAll in der XForm reinhängen zu können. Man kann hiermit Aktionen umbauen, Eigene Informationen anzeigen oder Darstellungen ändern. Hier die Liste der aktuellen XForm EPs:
+
+REX_XFORM_SAVED // Die Action DB Klasse - Nachdem die Daten gespeichert wurden 
+
+XFORM_EMAIL_BEFORE_REPLACEVARS // Bevor einzelne Werte im Email Template eingetragen werden
+XFORM_EMAIL_BEFORE_SEND // Bevor eine E-Mail an einen User rausgeht
+XFORM_EMAIL_SENT // Nachdem eine E-mail erfolgreich an einen User rausgeschickt wurde
+XFORM_EMAIL_SENT_FAILED // Nachdem eine E-Mail nicht an einen User geschickt werden konnte
+
+XFORM_MANAGER_SUBPAGES_TABLES // Um eigene Seiten in der XForm zu erweitern
+XFORM_MANAGER_REX_INFO // Ein Info EP um eigene Meldungen in einem Datensatz ausgeben zu können
+
+XFORM_MANAGER_DATA_EDIT_FUNC // Um einen Editiermodus eines Datensatz zu aktivieren
+XFORM_DATA_DELETE // Bevor ein Datensatz geloescht wird
+XFORM_DATA_DELETED // Nachdem ein Datensatz geloescht wurde
+XFORM_DATA_DATASET_DELETE // Bevor ein Datenergebnis (Suche) gelöscht wurde
+XFORM_DATA_DATASET_DELETED // Nachdem ein Datenergebnis (Suche) gelöscht wurde
+XFORM_DATA_TABLE_TRUNCATE // Bevor eine Tabelle geleert wird
+XFORM_DATA_TABLE_TRUNCATED // Nachdem eine Tabelle geleert wurde
+
+XFORM_DATA_UPDATE // Beim Update eines Datensatzes
+XFORM_DATA_ADD // Beim Hinzufügen eines Datensatzes
+XFORM_DATA_UPDATED // Nachdem ein Datensatz aktualisiert worden ist
+XFORM_DATA_ADDED // Nachdem ein Datensatz erstellt worden ist
+XFORM_DATA_FORM // Nachdem ein Datensatz aufgerufen worden ist (zum Erstellen oder Aktualisieren)
+
+XFORM_DATA_LIST // Zum Beeinflussen der Anzeige der Datensatzliste
+XFORM_DATA_LIST_SQL // Zum Beeinflussen der Anzeige der Datesatzliste über SQL
+
+XFORM_MANAGER_TABLE_FIELD_FUNC // Zum Beeinflussen der Anzeige der Feldliste
+
+XFORM_DATASET_IMPORT // Bevor der Import einer Datei startet
+XFORM_DATASET_IMPORT_DATA_UPDATE // Bevor ein Datensatz beim Import aktualisiert wird
+XFORM_DATASET_IMPORT_DATA_INSERT // Bevor ein Datensatz beim Import erstellt wird
+XFORM_DATASET_IMPORTED // Nachdem alle Datensätze importiert worden sind
